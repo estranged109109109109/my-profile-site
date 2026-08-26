@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TK - 프로젝트 기술 관리자</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                fontFamily: {
+                    sans: ['Inter', 'Noto Sans KR', 'system-ui', 'sans-serif']
+                },
+                extend: {
+                    colors: {
+                        'dark-bg': '#0f172a',
+                        'dark-card': '#1e293b',
+                        'accent-blue': '#3b82f6',
+                        'accent-purple': '#a855f7',
+                        'accent-green': '#10b981'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-100 overflow-x-hidden">
+    <!-- Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800 transition-all duration-300" id="navbar">
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+            <a href="#home" class="text-3xl font-bold bg-gradient-to-r from-blue-400 via-purple-400 to-green-400 bg-clip-text text-transparent">TK</a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex gap-12 items-center ml-auto">
+                <a href="#about" class="text-slate-300 hover:text-blue-400 transition-colors font-medium">소개</a>
+                <a href="#skills" class="text-slate-300 hover:text-purple-400 transition-colors font-medium">기술</a>
+                <a href="#projects" class="text-slate-300 hover:text-green-400 transition-colors font-medium">프로젝트</a>
+                <a href="#contact" class="inline-block bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white font-semibold px-6 py-2 rounded-lg transition-all">연락처</a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobileMenuBtn" class="md:hidden text-slate-100" aria-label="메뉴 토글">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-slate-900/95 border-t border-slate-800">
+            <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-3">
+                <a href="#about" class="text-slate-300 hover:text-blue-400 transition-colors py-2 font-medium">소개</a>
+                <a href="#skills" class="text-slate-300 hover:text-purple-400 transition-colors py-2 font-medium">기술</a>
+                <a href="#projects" class="text-slate-300 hover:text-green-400 transition-colors py-2 font-medium">프로젝트</a>
+                <a href="#contact" class="inline-block bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white font-semibold px-6 py-2 rounded-lg transition-all text-center">연락처</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-4 relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-blue-500/10 via-transparent to-green-500/10 opacity-40"></div>
+            <div class="relative z-10 text-center max-w-4xl">
+                <h1 class="text-5xl sm:text-6xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-400 via-purple-400 to-green-400 bg-clip-text text-transparent animate-fade-in">TK</h1>
+                <p class="text-2xl sm:text-3xl font-semibold text-slate-300 mb-4 animate-fade-in-delay-1">프로젝트 기술 관리자</p>
+                <p class="text-lg text-slate-400 mb-8 max-w-2xl mx-auto animate-fade-in-delay-2">
+                    개발자로 시작해서 프로젝트 기술 관리자로 일하고 있으며, AI를 활용해서 더욱 효과적으로 프로젝트를 수행하려고 합니다.
+                </p>
+                <a href="#contact" class="inline-block bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white font-semibold px-8 py-3 rounded-lg transition-all transform hover:scale-105 animate-fade-in-delay-3">
+                    연락하기
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 px-4 bg-gradient-to-b from-slate-900 to-slate-800">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center">소개</h2>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="fade-in-section">
+                        <h3 class="text-2xl font-semibold text-blue-400 mb-4">경력</h3>
+                        <p class="text-slate-300 leading-relaxed mb-6">
+                            처음에는 개발자로 시작했습니다. 코딩과 기술에 대한 열정으로 다양한 프로젝트를 수행했습니다.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed">
+                            현재는 프로젝트 기술 관리자로서 팀과 프로젝트를 이끌고 있습니다. 기술적 지식을 바탕으로 더 나은 결정을 내리고 있습니다.
+                        </p>
+                    </div>
+                    <div class="fade-in-section">
+                        <h3 class="text-2xl font-semibold text-purple-400 mb-4">방향성</h3>
+                        <p class="text-slate-300 leading-relaxed mb-6">
+                            AI 기술의 발전을 주목하고 있습니다. 이를 활용하면 프로젝트를 더욱 효과적으로 수행할 수 있다고 믿습니다.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed">
+                            팀의 생산성을 높이고, 더 나은 결과를 만들기 위해 끊임없이 학습하고 실험하고 있습니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center">기술 스택</h2>
+                <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <div class="fade-in-section skill-card bg-slate-900 rounded-lg p-6 border border-slate-700 hover:border-blue-400 transition-all hover:shadow-lg hover:shadow-blue-500/20">
+                        <div class="text-4xl mb-4">🟢</div>
+                        <h3 class="text-xl font-semibold text-blue-300 mb-2">Node.js</h3>
+                        <p class="text-slate-400 text-sm">서버사이드 JavaScript 런타임 환경</p>
+                    </div>
+                    <div class="fade-in-section skill-card bg-slate-900 rounded-lg p-6 border border-slate-700 hover:border-purple-400 transition-all hover:shadow-lg hover:shadow-purple-500/20">
+                        <div class="text-4xl mb-4">💛</div>
+                        <h3 class="text-xl font-semibold text-purple-300 mb-2">JavaScript</h3>
+                        <p class="text-slate-400 text-sm">웹 및 서버 개발의 핵심 언어</p>
+                    </div>
+                    <div class="fade-in-section skill-card bg-slate-900 rounded-lg p-6 border border-slate-700 hover:border-green-400 transition-all hover:shadow-lg hover:shadow-green-500/20">
+                        <div class="text-4xl mb-4">🤖</div>
+                        <h3 class="text-xl font-semibold text-green-300 mb-2">AI/LLM</h3>
+                        <p class="text-slate-400 text-sm">AI 기술을 활용한 프로젝트 최적화</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 px-4 bg-gradient-to-b from-slate-950 to-slate-900">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center">프로젝트</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Project Card 1 -->
+                    <div class="fade-in-section project-card bg-slate-900 rounded-lg overflow-hidden border border-slate-700 hover:border-blue-400 transition-all hover:shadow-lg hover:shadow-blue-500/30 hover:-translate-y-1">
+                        <div class="h-32 bg-gradient-to-br from-blue-600/30 to-blue-400/10"></div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-blue-300 mb-2">프로젝트 1</h3>
+                            <p class="text-slate-400 text-sm mb-4">프로젝트에 대한 설명을 입력하세요. 프로젝트의 목표, 주요 기능, 사용 기술 등을 간략히 소개합니다.</p>
+                            <div class="flex gap-2 flex-wrap">
+                                <span class="text-xs bg-blue-500/20 text-blue-300 px-3 py-1 rounded-full">Node.js</span>
+                                <span class="text-xs bg-blue-500/10 text-blue-200 px-3 py-1 rounded-full">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="fade-in-section project-card bg-slate-900 rounded-lg overflow-hidden border border-slate-700 hover:border-purple-400 transition-all hover:shadow-lg hover:shadow-purple-500/30 hover:-translate-y-1">
+                        <div class="h-32 bg-gradient-to-br from-purple-600/30 to-purple-400/10"></div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-purple-300 mb-2">프로젝트 2</h3>
+                            <p class="text-slate-400 text-sm mb-4">프로젝트에 대한 설명을 입력하세요. 프로젝트의 목표, 주요 기능, 사용 기술 등을 간략히 소개합니다.</p>
+                            <div class="flex gap-2 flex-wrap">
+                                <span class="text-xs bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full">JavaScript</span>
+                                <span class="text-xs bg-purple-500/10 text-purple-200 px-3 py-1 rounded-full">React</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="fade-in-section project-card bg-slate-900 rounded-lg overflow-hidden border border-slate-700 hover:border-green-400 transition-all hover:shadow-lg hover:shadow-green-500/30 hover:-translate-y-1">
+                        <div class="h-32 bg-gradient-to-br from-green-600/30 to-green-400/10"></div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-green-300 mb-2">프로젝트 3</h3>
+                            <p class="text-slate-400 text-sm mb-4">프로젝트에 대한 설명을 입력하세요. 프로젝트의 목표, 주요 기능, 사용 기술 등을 간략히 소개합니다.</p>
+                            <div class="flex gap-2 flex-wrap">
+                                <span class="text-xs bg-green-500/20 text-green-300 px-3 py-1 rounded-full">AI</span>
+                                <span class="text-xs bg-green-500/10 text-green-200 px-3 py-1 rounded-full">LLM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 px-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-4xl font-bold mb-8">연락처</h2>
+                <p class="text-slate-300 mb-8">저와 연락하고 싶으신가요? 아래 방법으로 연락주세요.</p>
+
+                <div class="bg-slate-900 rounded-lg p-8 border border-slate-700 fade-in-section hover:border-purple-500/50 transition-all">
+                    <div class="mb-12">
+                        <a href="mailto:XXX@naver.com" class="inline-flex items-center gap-3 bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white font-semibold px-12 py-4 rounded-lg transition-all transform hover:scale-105">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                            </svg>
+                            이메일 보내기
+                        </a>
+                    </div>
+                    <p class="text-slate-400">이메일: <span class="text-blue-400 font-semibold">XXX@naver.com</span></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800 py-16 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-8">
+            <p class="text-slate-400 text-sm">© 2024 TK. 모든 권리 보유.</p>
+            <a href="#home" class="inline-flex items-center gap-2 text-slate-400 hover:text-purple-400 transition-colors">
+                맨 위로
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M3.293 9.707a1 1 0 010-1.414l6-6a1 1 0 011.414 0l6 6a1 1 0 01-1.414 1.414L11 5.414V15a1 1 0 11-2 0V5.414L4.707 9.707a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
